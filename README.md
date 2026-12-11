@@ -63,6 +63,7 @@
 | [0283-move-zeroes](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [3983-subsequence-after-one-replacement](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
 | ------- |
@@ -134,6 +135,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/0003-longest-substring-without-repeating-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
