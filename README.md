@@ -17,11 +17,13 @@
 | [0283-move-zeroes](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/0485-max-consecutive-ones) |
 | [0896-monotonic-array](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/0896-monotonic-array) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/0152-maximum-product-subarray) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Hash Table
 |  |
 | ------- |
@@ -146,4 +148,20 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/0215-kth-largest-element-in-an-array) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
