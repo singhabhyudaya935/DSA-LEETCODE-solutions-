@@ -17,6 +17,7 @@
 | [0283-move-zeroes](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/0485-max-consecutive-ones) |
 | [0896-monotonic-array](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/0896-monotonic-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Dynamic Programming
@@ -33,6 +34,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/0202-happy-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Union-Find
 |  |
 | ------- |
@@ -139,6 +141,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/0003-longest-substring-without-repeating-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
@@ -164,4 +167,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/singhabhyudaya935/DSA-LEETCODE-solutions-/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
